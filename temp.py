@@ -1,7 +1,6 @@
 import logging
 from openai import AsyncOpenAI
 from config import settings
-from asyncio import run as asyncio_run
 
 async def initialize_assistant()-> str:
     try:
